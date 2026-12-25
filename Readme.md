@@ -28,7 +28,7 @@ Create a `Dockerfile` in the project root to containerize your Flask application
 
 ### Requirements
 
-1. Use Python 3.11 as the base image
+1. Use Python 3.15 as the base image
 2. Set a working directory (e.g., `/app`)
 3. Copy `requirements.txt` and install dependencies
 4. Copy all application code
@@ -38,7 +38,7 @@ Create a `Dockerfile` in the project root to containerize your Flask application
 ### Suggested Dockerfile structure
 
 ```dockerfile
-FROM python:3.11-slim
+FROM python:3.15-slim
 
 WORKDIR /app
 
